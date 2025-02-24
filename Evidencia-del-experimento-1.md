@@ -10,4 +10,8 @@ Aquí esta la evidencia de las pruebas realizadas para validar el experimento
 
 3. Reporte del test de performance del experimento
 
-[Reporte performance test](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EV2iBQbmPR1NorJ3QAxkVy4BrFxQVpEgY6SmsvcfG2ZluQ?e=MHxlkv)
+[Reporte performance test 1GB 1 nucleo](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EYxNa8uR209KkeVDw0BxJI4B3bVi3h2oo3ikxgVlJ9WJIA?e=7ZwO8w)
+
+[Reporte performance test 32GB 16 nucleos](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EbFYGKZiYdpPq5c12UP9gIcB6GhMGQG4aoLToy4d2u-Bmg?e=cXegnZ)
+
+[Reporte performance test 8GB 4 nucleos](https://uniandes-my.sharepoint.com/:b:/g/personal/jd_rodriguezg1234567_uniandes_edu_co/EbFYGKZiYdpPq5c12UP9gIcB6GhMGQG4aoLToy4d2u-Bmg?e=cXegnZ)
